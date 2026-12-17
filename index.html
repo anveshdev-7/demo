@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>La Lumière – Premium Restaurant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        /* ----- Reset & Base ----- */
+        *, *::before, *::after { box-sizing: border-box; margin:0; padding:0; }
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; line-height:1.6; color:#333; background:#fafafa; }
+        a { color:inherit; text-decoration:none; }
+        img { max-width:100%; height:auto; display:block; }
+
+        /* ----- Layout ----- */
+        header { position:relative; height:100vh; background:url('https://source.unsplash.com/1600x900/?fine-dining') center/cover no-repeat; }
+        header::before { content:''; position:absolute; inset:0; background:rgba(0,0,0,0.4); }
+        .hero { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:center; align-items:center; color:#fff; text-align:center; z-index:1; }
+        .hero h1 { font-size:4rem; margin-bottom:.5rem; }
+        .hero p { font-size:1.5rem; margin-bottom:2rem; }
+        .btn { background:#c59d5f; color:#fff; padding:.8rem 1.5rem; border-radius:30px; font-weight:bold; transition:background .3s; }
+        .btn:hover { background:#b08953; }
+
+        section { padding:4rem 2rem; max-width:1200px; margin:auto; }
+        h2 { font-size:2.5rem; margin-bottom:1.5rem; text-align:center; color:#222; }
+        p.lead { font-size:1.2rem; max-width:800px; margin:auto; text-align:center; color:#555; }
+
+        /* ----- About ----- */
+        .about { display:flex; flex-wrap:wrap; gap:2rem; align-items:center; }
+        .about img { flex:1 1 400px; border-radius:12px; }
+        .about .text { flex:1 1 400px; }
+        .about h3 { font-size:2rem; margin-bottom:.8rem; color:#222; }
+
+        /* ----- Menu ----- */
+        .menu-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:2rem; margin-top:2rem; }
+        .menu-item { background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 4px 12px rgba(0,0,0,.1); }
+        .menu-item img { height:180px; object-fit:cover; }
+        .menu-item .info { padding:1rem; }
+        .menu-item h4 { margin-bottom:.5rem; font-size:1.3rem; color:#222; }
+        .menu-item p { font-size:.95rem; color:#555; }
+
+        /* ----- Gallery ----- */
+        .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:1rem; }
+        .gallery img { border-radius:8px; transition:transform .3s; }
+        .gallery img:hover { transform:scale(1.05); }
+
+        /* ----- Footer ----- */
+        footer { background:#222; color:#ddd; text-align:center; padding:2rem; }
+        footer a { color:#c59d5f; }
+    </style>
+</head>
+<body>
+
+<!-- HERO -->
+<header>
+    <div class="hero">
+        <h1>La Lumière</h1>
+        <p>Exquisite dining & unforgettable moments</p>
+        <a href="#reservation" class="btn">Reserve a Table</a>
+    </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>Welcome to Elegance</h2>
+    <p class="lead">At La Lumière we blend timeless culinary traditions with modern flair, offering a sensory journey in an intimate setting.</p>
+    <div class="about">
+        <img src="https://source.unsplash.com/800x600/?restaurant-interior" alt="Restaurant interior">
+        <div class="text">
+            <h3>Our Story</h3>
+            <p>Founded in 2010, our kitchen brings together master chefs, locally‑sourced ingredients and an ever‑evolving tasting menu. Whether it’s a romantic evening or a celebratory feast, every dish is crafted to delight the palate and inspire conversation.</p>
+        </div>
+    </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+    <h2>Signature Tasting Menu</h2>
+    <p class="lead">Seasonal creations prepared with precision and passion.</p>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://source.unsplash.com/500x300/?oysters" alt="Oysters">
+            <div class="info">
+                <h4>Oyster Prelude</h4>
+                <p>Freshly shucked oysters with a citrus‑herb vinaigrette.</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://source.unsplash.com/500x300/?soup" alt="Soup">
+            <div class="info">
+                <h4>Silk Carrot Velouté</h4>
+                <p>Creamy carrot soup accented with toasted cumin and microgreens.</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://source.unsplash.com/500x300/?steak" alt="Steak">
+            <div class="info">
+                <h4>Grass‑Fed Filet Mignon</h4>
+                <p>Seared to perfection, served with truffle‑infused mashed potatoes.</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://source.unsplash.com/500x300/?dessert" alt="Dessert">
+            <div class="info">
+                <h4>Chocolate Ganache Tart</h4>
+                <p>Dark chocolate ganache atop a buttery almond crust, with a raspberry coulis.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+    <h2>Moments Captured</h2>
+    <p class="lead">A glimpse of our ambience, culinary art and happy guests.</p>
+    <div class="gallery">
+        <img src="https://source.unsplash.com/600x400/?wine-glass" alt="Wine">
+        <img src="https://source.unsplash.com/600x400/?table-setting" alt="Table setting">
+        <img src="https://source.unsplash.com/600x400/?chef" alt="Chef">
+        <img src="https://source.unsplash.com/600x400/?dining" alt="Dining">
+        <img src="https://source.unsplash.com/600x400/?cocktail" alt="Cocktail">
+        <img src="https://source.unsplash.com/600x400/?dessert" alt="Dessert">
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2024 La Lumière – All Rights Reserved.</p>
+    <p>123 Gourmet Lane, Foodie City, FC 45678 | <a href="tel:+1234567890">+1 (234) 567‑890</a> | <a href="mailto:info@lamillion.com">info@lamillion.com</a></p>
+    <p><a href="#reservation">Make a Reservation</a></p>
+</footer>
+
+</body>
+</html>
